@@ -42,14 +42,6 @@
 //! See the documentaion of [error](error/index.html) module for more details.
 #![warn(missing_docs)]
 
-#[cfg(feature = "serialize")]
-extern crate serde;
-#[cfg(feature = "serialize")]
-#[macro_use]
-extern crate serde_derive;
-#[macro_use]
-extern crate trackable_derive;
-
 use std::borrow::Cow;
 use std::fmt;
 use std::task::Poll;
